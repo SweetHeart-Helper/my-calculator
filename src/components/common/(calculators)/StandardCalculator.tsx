@@ -244,6 +244,27 @@ export default function StandardCalculator() {
       {/* 3. 계산기 외부로 이동된 안내 문구 */}
       <div className="mt-8 w-full max-w-[340px] px-2 text-xs text-center text-gray-600 leading-relaxed">
         <div className="bg-white/50 backdrop-blur-sm p-4 rounded-2xl border border-gray-200 shadow-sm">
+          {/* --- Amazon Associates Section (General Content Version) --- */}
+          <div className="mt-8 p-6 rounded-2xl border-2 border-dashed border-[#BDAF99] bg-white/50 text-center">
+            <p className="text-[12px] font-black text-[#4a4235] mb-3 uppercase tracking-[0.15em]">
+              Daily Essentials for You
+            </p>
+
+            <a
+              href="https://amzn.to/41qioas"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-block bg-[#BDAF99] hover:bg-[#e68a00] text-black font-black py-4 px-8 rounded-xl transition-all shadow-lg active:scale-95 text-[15px] uppercase"
+            >
+              Discover Today's Trending Items
+            </a>
+
+            <p className="mt-4 text-[10px] text-[#9c917f] italic leading-tight">
+              As an Amazon Associate, I earn from qualifying purchases.
+              <br />
+              Support our free tools by checking out these amazing deals!
+            </p>
+          </div>
           📘 <strong className="text-gray-800">Calculation Standards</strong>
           <div className="mt-2 text-left space-y-1 inline-block mx-auto">
             <p>• All operations follow standard arithmetic rules.</p>
