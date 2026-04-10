@@ -1,0 +1,56 @@
+import Layout from "@/components/MDXLayout";
+
+export default ({ children }) => (
+  <Layout>
+    <div className="homepage-wrapper w-full p-4 md:p-16 overflow-x-hidden">
+      
+      <h1 className="text-3xl md:text-5xl font-black mb-6">
+        Finance Toon
+      </h1>
+
+      <p className="text-base md:text-lg leading-relaxed break-words">
+        Finance Toon provides easy-to-use tools for everyday financial and health
+        calculations. We believe that getting the answers you need shouldn't be complicated.
+      </p>
+
+      <div className="mt-8">
+        {children}
+      </div>
+    </div>
+
+    <style jsx="true">{`
+      /* 1. 라이트 모드: 모든 글자 요소를 검정으로 강제 */
+      /* 대상을 .homepage-wrapper 내부 전체로 넓혔습니다 */
+      :global(.homepage-wrapper h1),
+      :global(.homepage-wrapper p),
+      :global(.homepage-wrapper span),
+      :global(.prose h1),
+      :global(.prose p) {
+        font-size: clamp(1.25rem, 4vw, 1.5rem) !important;
+        line-height: 1.6 !important;
+        font-weight: 900 !important;
+        color: #000000 !important; /* 라이트: 검정 */
+        overflow-wrap: break-word;
+        word-break: break-word;
+      }
+
+      /* 2. 다크 모드: 흰색으로 강제 */
+      :global(.dark .homepage-wrapper h1),
+      :global(.dark .homepage-wrapper p),
+      :global(.dark .homepage-wrapper span),
+      :global(.dark .prose h1),
+      :global(.dark .prose p) {
+        color: #ffffff !important; /* 다크: 흰색 */
+      }
+
+      :global(html, body) {
+        overflow-x: hidden;
+        width: 100%;
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+    `}</style>
+
+  </Layout>
+);

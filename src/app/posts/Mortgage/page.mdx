@@ -1,0 +1,35 @@
+import { MortgageComics, MortgageArticle } from "@/components/common";
+import MDXLayoutComponent from "@/components/MDXLayout";
+import MortgageCalculator from "@/components/common/(calculators)/Mortgage";
+import MortgageComicsData from "@/components/common/comics/MortgageComics.json";
+import MortgageModal from "@/components/modal/MortgageModal";
+
+{/* ✅ Comic */}
+
+<div id="comic-container">
+  {/* ✅ '공통 기계'에 '리파이낸스 만화 내용물'을 넣어줍니다. */}
+  <MortgageComics data={MortgageComicsData} />
+</div>
+
+{/* ✅ Calc */}
+
+<div id="calc" className="text-center px-4 max-w-4xl mx-auto">
+  <h1 className="text-[32px] font-black tracking-tighter text-[var(--text-main)] mt-12 mb-2 leading-tight">
+    30 vs. 15 Year Mortgage
+  </h1>
+  
+  {/* <p> 대신 <div>를 사용하여 내부 컴포넌트와의 충돌을 방지합니다 */}
+  <div className="text-[14px] font-medium text-[var(--text-muted)] opacity-70 mb-10">
+   See your monthly payment and total interest instantly.
+  </div>
+
+<MortgageModal />
+  <MortgageCalculator />
+  
+</div>
+
+{/* ✅ article */}
+
+<div id="article">
+  <MortgageArticle />
+</div>

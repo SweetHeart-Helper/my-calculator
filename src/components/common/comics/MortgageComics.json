@@ -1,0 +1,63 @@
+{
+  "panels": [
+    {
+      "panelId": 1,
+      "character": "alex",
+      "title": "RENTING'S COMFORT",
+      "imagePath": "/mortgage/cut01.webp",
+      "speechText": "Renting feels simple. No debt. No interest payments to worry about.",
+      "altText": "RENTING'S COMFORT",
+      "tailPosition": "none"
+    },
+    {
+      "panelId": 2,
+      "character": "panel-5",
+      "title": "THINKING OF BUYING?",
+      "imagePath": "/mortgage/cut02.webp",
+      "speechText": "Maybe I should look at the numbers first...",
+      "altText": "THINKING OF BUYING?",
+      "tailPosition": "left"
+    },
+    {
+      "panelId": 3,
+      "character": "ben",
+      "title": "EXPERT ADVICE",
+      "imagePath": "/mortgage/cut03.webp",
+      "speechText": "Before you decide, compare the mortgage options carefully.",
+      "altText": "EXPERT ADVICE",
+      "tailPosition": "none"
+    },
+    {
+      "panelId": 4,
+      "character": "ben",
+      "title": "INTEREST REALITY",
+      "imagePath": "/mortgage/cut04.webp",
+      "speechText": "A lower rate can make a big difference in your total cost over time.",
+      "altText": "INTEREST REALITY",
+      "tailPosition": "none"
+    },
+    {
+      "panelId": 5,
+      "character": "panel-5",
+      "title": "REALIZATION",
+      "imagePath": "/mortgage/cut05.webp",
+      "speechText": "The difference is huge! I need to make the right choice.",
+      "altText": "REALIZATION",
+      "tailPosition": "right"
+    },
+    {
+      "panelId": 6,
+      "character": "alex",
+      "title": "CONFIDENT FUTURE",
+      "imagePath": "/mortgage/cut06.webp",
+      "speechText": "I see. The right choice depends on my budget and long-term goals.",
+      "altText": "CONFIDENT FUTURE",
+      "tailPosition": "none"
+    }
+  ],
+  "footer": {
+    "title": "Let's compare the numbers!",
+    "description": "Compare 15-year vs 30-year mortgage payments below or use the calculator to see the real difference.",
+    "cta": "Use the calculator"
+  }
+}

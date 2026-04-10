@@ -1,0 +1,148 @@
+@import "tailwindcss";
+
+:root {
+  /* [Light Mode] 명확한 블랙/화이트 대비 */
+  --bg-main: #ffffff; /* 배경: 순백색 (#FFFFFF) */
+  --bg-card: #f8f9fa; /* 카드: 연회색 (#F8F9FA) */
+  --bg-sub: #f1f5f9; /* 계산기 바디: 연회색 */
+
+  --bg-container: #f7f9fc;
+  --bg-header: #1e4fa3;
+  --text-main: #121212; /* 텍스트: 진한 검정 (#121212) */
+  --text-header: #ffffff;
+  --text-hero: #003366;
+  --text-sub: #64748b; /* slate-500 */
+  --accent-blue: #0047bb; /* 금융 포인트: 신뢰의 블루 */
+  --accent-green: #2ecc71;
+  --accent-orange: #ff9500; /* 계산기 연산자: 활기찬 오렌지 */
+  --border: rgba(0, 0, 0, 0.08); /* 라이트 모드 은은한 테두리 */
+  --border-color: #cccccc;
+  --dynamic-font-size: 16px; /* 기본값 */
+}
+
+/* .dark 클래스가 붙었을 때 변수값을 강제로 바꿈 */
+.dark {
+  --bg-main: #121212 !important; /* 배경: 블랙 (#121212) */
+  --bg-card: #1e1e1e !important; /* 카드: 다크 그레이 (#1E1E1E) */
+  --text-main: #ececec !important; /* 텍스트: 연회색 (#ECECEC) */
+  --text-hero: #3b82f6 !important;
+  --border: rgba(255, 255, 255, 0.1) !important; /* 다크 모드 테두리 */
+  --accent-blue: #3b82f6;
+  --accent-orange: #ff9f0a;
+  /* 다크 모드: 배경보다 훨씬 밝은 연회색 (이미지 대비 필수) */
+  --text-sub: #94a3b8 !important; /* slate-400 */
+}
+
+[data-theme="dark"] {
+  --bg-container: #1a1a1a;
+  --bg-card: #2d2d2d;
+  --bg-header: #3b82f6;
+  --text-main: #f0f0f0;
+  --text-header: #ffffff;
+  --border-color: #444444;
+}
+
+body {
+  background-color: var(--bg-main);
+  color: var(--text-main);
+  margin: 0;
+  /* 모드 전환 시 부드러운 배경색 변화 효과 */
+  transition:
+    background-color 0.3s ease,
+    color 0.3s ease;
+  font-family: inherit;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* 카드 배경색 강제 적용 */
+.theme-card {
+  background-color: var(--bg-card) !important;
+  color: var(--text-main) !important;
+  border: 1px solid var(--border);
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+}
+
+/* ✅ 폰트 및 기사 관련 스타일 */
+article,
+.article-container,
+#article,
+.comic-container {
+  /* 네비바에서 설정한 변수값을 기본 폰트 크기로 사용합니다. */
+  font-size: var(--dynamic-font-size, 16px) !important;
+  line-height: 1.6; /* 가독성을 위한 줄간격 */
+}
+
+/* ✅ 아티클 내부의 텍스트 요소들이 부모(article)의 크기를 그대로 상속받게 합니다. */
+article p,
+article li,
+article span,
+article div,
+.comic-text {
+  font-size: inherit;
+}
+
+/* ✅ 제목(h1, h2, h3)은 본문보다 일정 비율로 더 크게 자동 조절되게 합니다. */
+article h1 {
+  font-size: 2em;
+} /* 본문의 2배 */
+article h2 {
+  font-size: 1.5em;
+} /* 본문의 1.5배 */
+article h3 {
+  font-size: 1.25em;
+} /* 본문의 1.25배 */
+
+/* ✅ 네비바의 신호(--dynamic-font-size)를 받는 모든 영역 */
+article, 
+.article-container, 
+#article, 
+#comic,             /* 👈 만화 섹션 ID 추가 */
+.comic-container {
+  font-size: var(--dynamic-font-size, 16px) !important;
+  line-height: 1.6;
+}
+
+/* ✅ 내부 텍스트들이 부모(만화/아티클)의 크기를 상속받음 */
+article *,
+#comic *,
+.comic-container * {
+  font-size: inherit;
+}
+
+/* ✅ 만화 속 제목이나 강조 텍스트가 필요하다면 비율로 설정 */
+#comic h3,
+.comic-title {
+  font-size: 1.2em;
+  font-weight: bold;
+}
+
+.prose {
+  color: var(--text-main);
+  font-size: inherit;
+}
+
+.prose h1,
+.prose h2,
+.prose h3,
+.prose strong {
+  color: var(--text-main);
+}
+
+.prose a {
+  color: var(--accent-blue);
+}
+
+.prose code {
+  color: var(--accent-orange);
+}
+
+/* ✅ 폰트 조절 적용 영역 */
+.font-scale-area {
+  font-size: var(--dynamic-font-size, 16px);
+  line-height: 1.6;
+}
+
+/* 내부 요소는 부모 크기 따라감 */
+.font-scale-area * {
+  font-size: inherit;
+}
