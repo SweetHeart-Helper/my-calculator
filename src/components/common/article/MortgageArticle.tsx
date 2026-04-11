@@ -236,26 +236,3 @@ const MortgageArticle: React.FC = () => {
 };
 
 export default MortgageArticle;
-{
-  /* --- Amazon Associates Section (Dark/Light Mode Ready) --- */
-}
-<div className="mt-10 p-6 rounded-[2rem] border border-[#BDAF99]/30 bg-[#E3DDCF]/20 dark:bg-[#BDAF99]/10 text-center">
-  <p className="text-[11px] font-bold text-[#9c917f] dark:text-[#BDAF99] mb-4 uppercase tracking-widest opacity-80">
-    Handpicked for You
-  </p>
-
-  <a
-    href="https://amzn.to/41qioas"
-    target="_blank"
-    rel="noopener noreferrer"
-    className="inline-block bg-[#BDAF99] hover:bg-[#a69882] dark:bg-[#BDAF99]/80 dark:hover:bg-[#BDAF99] text-white dark:text-[#1a1a1a] font-bold py-3 px-10 rounded-full transition-all duration-300 shadow-sm hover:shadow-md active:scale-95 text-[13px]"
-  >
-    Explore Daily Essentials
-  </a>
-
-  <p className="mt-4 text-[9px] text-[#9c917f] dark:text-[#BDAF99]/60 italic leading-relaxed opacity-60">
-    As an Amazon Associate, I earn from qualifying purchases.
-    <br />
-    Check out today's featured deals to support our free tools.
-  </p>
-</div>;
